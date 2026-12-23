@@ -1,0 +1,9 @@
+- name: Java Automatic Release
+  # You may pin to the exact commit or the version.
+  # uses: fulminazzo/java-automatic-release@a3a80414c1e6081f6c08421a487f9524405d3158
+  uses: fulminazzo/java-automatic-release@v5
+  with:
+    # The Java version to use when setting up Java.
+    java-version: # optional, default is 11
+    # The submodules to exclude from the release, separated by spaces. Type MAIN to exclude the main module
+    excluded-modules: # optional, default is 
