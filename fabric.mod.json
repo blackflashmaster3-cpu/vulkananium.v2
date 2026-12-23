@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "seedgen_vulkanamium",
+  "version": "0.2.0",
+  "name": "SeedGen Vulkanamium",
+  "description": "Predicts distant terrain from a known world seed and draws it with its own LOD renderer.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.seedgen.SeedGenMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "*"
+  },
+  "mixins": [
+    "seedgen.mixins.json"
+  ]
+}
